@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raharjo Karya Digital</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="claude:search" content="Halaman depan Raharjo Karya Digital, pengembang aplikasi Android dari Indonesia. Menampilkan profil singkat, aplikasi MyJourney sebagai asisten harian, tautan kebijakan privasi dan syarat ketentuan, serta email kontak. Landing page studio aplikasi, homepage developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tenang, tumbuh, dapat dipercaya — studio kecil pembuat aplikasi keluarga.
+   IDEA: papan nama studio: logo tunas dalam kurung kode, lalu etalase aplikasi.
+   PICTURE: logo Raharjo Karya Digital besar di panel putih, lalu kartu MyJourney.
+   COLOUR and TYPE: hijau tua #16463A + teal #2E9A93 dari logo, latar mint pucat; Montserrat seperti huruf logo.
+   LAYOUT: hero teks + logo, etalase aplikasi, prinsip, kontak; satu kolom di HP. */
+:root{color-scheme:light dark;--bg:light-dark(#f4faf8,#0f1f1b);--card:light-dark(#ffffff,#172b26);--ink:light-dark(#16463a,#e4f3ef);--mute:light-dark(#4f6b64,#a9c7bf);--teal:light-dark(#2e9a93,#5cc4bc);--green:#16463a;--soft:light-dark(#dff1ed,#1d3a34);--line:light-dark(#d6e9e4,#24423b);--rose:#b83268;--deep:#8f2350}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+a{color:var(--teal)}
+h1,h2,.brand{font-family:Montserrat,"Plus Jakarta Sans",sans-serif}
+h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding-block:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.brand img{width:44px;height:auto}
+.brand span{color:var(--teal)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.nav a{color:var(--mute);text-decoration:none}.nav a:hover{color:var(--teal)}
+.hero{padding-block:clamp(24px,5vw,64px) clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5.6vw,54px);font-weight:800;letter-spacing:-.02em;max-width:15ch;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p{font-size:clamp(17px,2vw,19px);color:var(--mute);max-width:52ch;margin:18px 0 0}
+.logo{background:#fff;border-radius:28px;padding:clamp(22px,3.5vw,40px);box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(22,70,58,.45);border-bottom:6px solid #2e9a93}
+.logo img{display:block;width:100%;height:auto}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.logo{max-width:360px}}
+</style>
+<header class="wrap top">
+  <a class="brand" href="./"><img src="assets/logo-mark.png" alt="" width="160" height="116">Raharjo Karya <span>Digital</span></a>
+  <nav class="nav"><a href="#aplikasi">Aplikasi</a><a href="#prinsip">Prinsip</a><a href="#kontak">Kontak</a></nav>
+</header>
+<section class="wrap hero">
+  <div>
+    <h1>Aplikasi sederhana untuk hari-hari <em>keluarga Indonesia</em></h1>
+    <p>Raharjo Karya Digital membuat aplikasi Android yang rapi, ringan, dan menghormati privasi: data Anda tetap di perangkat Anda.</p>
+  </div>
+  <div class="logo"><img src="assets/logo-rkd.png" alt="Logo Raharjo Karya Digital" width="640" height="528"></div>
+</section>
+
+<style>
+.app{background:var(--rose);color:#fff;border-radius:28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);padding:clamp(24px,4vw,48px);overflow:hidden}
+.app .ico{width:76px;height:76px;border-radius:20px;display:block;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.app h2{font-size:clamp(30px,4.5vw,44px);font-weight:800;margin:18px 0 6px}
+.app .tag{font-weight:600;opacity:.92;margin:0 0 14px}
+.app p{margin:0 0 14px;max-width:46ch;color:#ffeef5}
+.app ul{margin:0 0 20px;padding-left:20px;color:#ffeef5}.app li{margin:3px 0}
+.badge{display:inline-block;background:#fff;color:var(--deep);font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
+.links{margin-top:16px;font-size:14px;display:flex;gap:16px;flex-wrap:wrap}.links a{color:#fff}
+.phone{align-self:end;justify-self:center;width:min(100%,280px);background:#fff8f4;border-radius:30px 30px 0 0;padding:16px 14px 0;box-shadow:0 -6px 30px rgba(0,0,0,.2);color:#2a1a21;margin-bottom:calc(-1 * clamp(24px,4vw,48px))}
+.phone .bar{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:#b83268;margin-bottom:10px}
+.phone .bar svg{width:24px;height:24px}
+.tile{background:#fff;border:1px solid #f1dde5;border-radius:14px;padding:10px 12px;margin-bottom:8px;font-size:13px}
+.tile b{display:block;font-size:13.5px}
+.meter{height:6px;background:#fbe4ee;border-radius:9px;margin-top:6px;overflow:hidden}.meter i{display:block;height:100%;background:#b83268;border-radius:9px}
+.sample{font-size:11px;color:#9b8890;text-align:center;padding:4px 0 10px}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.phone{margin-top:8px}}
+</style>
+<section class="wrap" id="aplikasi">
+  <article class="app">
+    <div>
+      <svg class="ico" viewBox="0 0 160 160" role="img" aria-label="Logo MyJourney">
+        <rect width="160" height="160" rx="36" fill="#B83268" stroke="#ffffff55" stroke-width="2"/>
+        <path d="M34 82 L80 42 L126 82" fill="none" stroke="#FFF3EA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M80 128 C58 112 50 100 50 90 C50 79 58 72 67 72 C73 72 78 76 80 81 C82 76 87 72 93 72 C102 72 110 79 110 90 C110 100 102 112 80 128 Z" fill="#F7A6C4"/>
+      </svg>
+      <h2>MyJourney</h2>
+      <p class="tag">Asisten harian untuk ibadah dan rumah tangga</p>
+      <p>Satu aplikasi untuk menjaga ritme hari: hafalan Al-Qur'an, dapur, belanja, jadwal, keuangan, dan target pribadi.</p>
+      <ul>
+        <li>Target hafalan, muraja'ah, bacaan Arab &amp; Latin, murottal &mdash; selalu gratis</li>
+        <li>Stok dapur dan daftar belanja otomatis</li>
+        <li>Plan kegiatan pagi hingga malam dengan pengingat</li>
+        <li>Catatan pengeluaran dan target mingguan/bulanan</li>
+      </ul>
+      <span class="badge">Segera hadir di Google Play</span>
+      <div class="links"><a href="myjourney/privacy/">Kebijakan Privasi</a><a href="myjourney/terms/">Syarat dan Ketentuan</a></div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="bar"><svg viewBox="0 0 160 160"><rect width="160" height="160" rx="36" fill="#B83268"/><path d="M34 82 L80 42 L126 82" fill="none" stroke="#FFF3EA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M80 128 C58 112 50 100 50 90 C50 79 58 72 67 72 C73 72 78 76 80 81 C82 76 87 72 93 72 C102 72 110 79 110 90 C110 100 102 112 80 128 Z" fill="#F7A6C4"/></svg>Beranda</div>
+      <div class="tile"><b>Hafalan &amp; Muraja'ah</b>Capaian 62%<div class="meter"><i style="width:62%"></i></div></div>
+      <div class="tile"><b>Plan Hari Ini</b>4 dari 6 kegiatan selesai<div class="meter"><i style="width:67%"></i></div></div>
+      <div class="tile"><b>Stok Dapur</b>3 bahan perlu dibeli</div>
+      <div class="tile"><b>Sisa Anggaran</b>Rp 1.250.000</div>
+      <div class="sample">Contoh tampilan</div>
+    </div>
+  </article>
+</section>
+
+<style>
+.band{padding-block:clamp(40px,6vw,80px)}
+.band h2{font-size:clamp(26px,3.5vw,34px);font-weight:800;margin-bottom:22px;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.p{border-top:4px solid var(--teal)}
+.p h3{font-size:18px;font-weight:700;margin-bottom:8px;color:var(--ink)}
+.p p{margin:0;color:var(--mute);font-size:15.5px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap band" id="prinsip">
+  <h2>Prinsip kami</h2>
+  <div class="grid">
+    <div class="p"><h3>Data tetap di perangkat</h3><p>Tanpa akun dan tanpa server penyimpan data pribadi. Catatan Anda hanya ada di HP Anda.</p></div>
+    <div class="p"><h3>Tanpa iklan</h3><p>Tidak ada iklan yang mengganggu. Pengembangan didukung oleh fitur Premium opsional.</p></div>
+    <div class="p"><h3>Ringan dan berbahasa Indonesia</h3><p>Dirancang untuk kebiasaan sehari-hari keluarga Indonesia, nyaman dipakai di HP mana pun.</p></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--green);color:#e4f3ef;border-radius:28px;padding:clamp(28px,4vw,48px);margin-bottom:28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
+.contact h2{font-size:clamp(24px,3vw,30px);font-weight:800;margin-bottom:8px;color:#fff}
+.contact p{margin:0;color:#a9d6cf}
+.mail{font-size:clamp(18px,2.4vw,22px);font-weight:700;color:#7fe0d6}
+.foot{color:var(--mute);font-size:13.5px;padding-bottom:32px}
+</style>
+<footer class="wrap" id="kontak">
+  <div class="contact">
+    <div><h2>Kontak</h2><p>Pertanyaan, masukan, atau kerja sama:</p></div>
+    <a class="mail" href="mailto:dev@raharjokarya.id">dev@raharjokarya.id</a>
+  </div>
+  <p class="foot">&copy; 2026 Raharjo Karya Digital &middot; Indonesia</p>
+</footer>
+</body>
+</html>
